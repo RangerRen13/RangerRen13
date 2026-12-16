@@ -13,8 +13,7 @@ I prefer systems programming, especially in C, because:
 > *"If it looks nice, I probably didn't make it"*
 > *- RangerRen13*
 
-I speak fluent English, as it is my first language.
-I am learning French, and speak some Japanese.
+I speak fluent English and it is my first language.
 
 Some of my hobbies are:
 - Programming
